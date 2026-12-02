@@ -1,5 +1,10 @@
 # IBM Quantum Developer Conference 2026
 
+> [!CAUTION]                                                                                                                                                                          
+> **This event has concluded.** This repository is an archived read-only snapshot of the material as it was at the event: it is not maintained, the pinned dependencies are those that were current in Nov 2026, and this is not an officially supported IBM Quantum software.
+>
+>  For maintained tutorials and documentation, see [IBM Quantum Learning](https://quantum.cloud.ibm.com/learning/) and the [Qiskit documentation](https://quantum.cloud.ibm.com/docs).
+
 ![QDC Banner](./QDC_banner.png "QDC Banner")
 
 Welcome to the IBM Quantum Developer Conference 2026! These challenges are designed to test your quantum computing skills using the Qiskit product features announced during QDC. The competition spans three days and features two challenge tracks.
